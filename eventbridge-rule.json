@@ -1,0 +1,10 @@
+{
+"source": ["aws.s3"],
+"detail-type": ["AWS API Call via CloudTrail"],
+"detail": {
+"eventName": ["GetObject", "PutObject", "DeleteObject"],
+"requestParameters": {
+"bucketName": ["confidential-finance-vault-111867605342"]
+}
+}
+}
